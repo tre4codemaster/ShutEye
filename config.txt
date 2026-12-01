@@ -1,3 +1,12 @@
+# =====================================================================
+# NEW SITE (the multi-page Durable block) READS THESE LINES FROM THIS FILE:
+#   tagline, showTagline, synopsis, fact, cast (incl. "| | voice" lines), crew, news, contactText, email, social,
+#   copyright, castAuto, trailer (YouTube/Vimeo link), and showTrailer / showSynopsis / showCast / showCrew / showNews / showContact.
+# Cast photos: a new actor needs cutout_<name>.webp and portrait_<name>.webp uploaded next to this file (name = the part after "portrait_").
+# Everything else below is from the old site and is ignored by the new one. Edit on GitHub, commit, refresh in a minute or two.
+# If this file can't be loaded, the site shows the text it was built with.
+# =====================================================================
+
 # SHUTEYE CONFIG — upload this file to your GitHub repo's assets folder.
 # Edit, save (commit) on GitHub, and your site updates in about 5 minutes.
 # Lines starting with # are ignored. Delete a line (or put # in front) to go back to the built-in default.
@@ -417,4 +426,4 @@ social = Facebook | https://www.facebook.com/ShutEyeMovie/
 # signup = Join the mailing list | https://example.com/signup
 
 # --- Footer line shown at the bottom of each page ---
-copyright = © 2026 Shuteye. All rights reserved.
+copyright = © 2027 Shuteye. All rights reserved.
