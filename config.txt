@@ -461,9 +461,9 @@ castRows = 4, 4, 3
 #   To link a post: replace the Instagram address with the exact post address, and replace  placeholder  with your picture's file name.
 news = Dec 20, 2025 | Picture lock | Picture Lock with editor Ken Blackwell (“The Nun,” “The Expendables,” “Pet Semetary.”) | https://instagram.com/shuteyethemovie
 news = Nov 2025 | Official end credits song announced | “Don’t Close Your Eyes” by Anzu Lawson is announced as the official end credits (and only “song”) to appear in “ShutEye.” | https://instagram.com/shuteyethemovie
-news = Jun 21, 2025 | That’s a wrap | ShutEye is in the can! Principal filming complete. | https://www.instagram.com/p/DLSeNusxGiU/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==
+news = Jun 21, 2025 | That’s a wrap | ShutEye is in the can! Principal filming complete. | https://www.instagram.com/p/DLSeNusxGiU/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA== | news_wrap.jpg
 news = Jun 2, 2025 | Principal filming begins | Principal filming begins at Mystery Ridge Movie Ranch in Coeur d’Alene, Idaho. | https://www.instagram.com/reel/DKZ_rCxvaCB/ | news_filming.jpg
-news = May 4, 2025 | DJ Qualls joins as Ash | DJ Qualls officially announced as “Ash” in the apocalyptic thriller, “ShutEye.” | https://www.instagram.com/p/DKvkMTyR3OQ/?img_index=1
+news = May 4, 2025 | DJ Qualls joins as Ash | DJ Qualls officially announced as “Ash” in the apocalyptic thriller, “ShutEye.” | https://www.instagram.com/p/DKvkMTyR3OQ/?img_index=1 | news_dj.jpg
 news = Feb 2025 | Composer announced | Andrea Possee officially announced as composer for “ShutEye.”
 news = Sep 2024 | Location scouting | The producing team scouts locations for the upcoming thriller, “ShutEye.”
 news = May 2024 | Director of Photography attached | Director of Photography Dan Ayers (“Avatar,” “NCIS,” and so many more) is attached to “ShutEye.”
