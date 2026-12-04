@@ -139,7 +139,7 @@ showTrailer = true
 
 # The Trailer page is replaced by a Coming Soon page (menu word and page). Set to false to bring the trailer page back.
 trailerComingSoon = true
-showSynopsis = false
+showSynopsis = true
 showCast = true
 showCrew = true
 showStills = true
@@ -267,9 +267,8 @@ trailerCaption = Trailer #1
 # Photo above the synopsis text (soft vignette). Upload the file to the repo root. Leave the line out or put a # in front to hide it.
 synopsisPhoto = family.webp
 # One line per paragraph. Add as many as you like.
-synopsis = As a devastating global plague makes sleep fatal, unsuccessful pharmaceutical researcher Martha Bonet (Erin Carere) reunites with her estranged family in a desperate bid to save humanity.
-synopsis = Alongside her former Marine husband Karl (Zac Titus) and their two children, Bea (Riona Lally) and Matt (Macleay Bolgatz), Martha must fight through a perilous forest to locate a rare plant she believes holds the cure.
-synopsis = Their survival is threatened by Ash (DJ Qualls), a brilliant and nihilistic psychiatric ward escapee hunting in the woods, and his bloodthirsty sidekick Keres (Carlo Carere), both driven deeper into madness by severe sleep deprivation as they try to seize the cure for themselves.
+synopsis = If you fall asleep, you die:
+synopsis = Four days into a plague that kills everyone the moment they drift off, a failing pharmaceutical researcher and her estranged family fight their way through a deadly forest -- and its sleep-deprived psycho killers -- to find a plant only she believes is the cure.
 # Quick facts: fact = Label | Value
 fact = Genre | Thriller
 fact = Runtime | 90 min
