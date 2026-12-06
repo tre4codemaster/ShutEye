@@ -500,7 +500,7 @@ news = May 2024 | Director of Photography attached | Director of Photography Dan
 # download = Trailer file | https://vimeo.com/
 
 # --- CONTACT ---
-contactText = For press, festivals and distribution, get in touch.
+contactText = Press · Festivals · Distribution
 email = erincarere@gmail.com
 social = Instagram | https://instagram.com/shuteyethemovie
 social = Facebook | https://www.facebook.com/ShutEyeMovie/
