@@ -443,6 +443,30 @@ crew = Musicians | Erin Carere (Vocals)
 crew = Score Mixed by | Hilgrove Kenrick
 crew = Additional Recording at | The Analog Vibe In Los Angeles, CA
 crew = Recording Engineer | Andrés Pook Jamerson
+crew = Special Thanks | Alison Vasan
+crew = Special Thanks | Michael Antonello
+crew = Special Thanks | Susan Sherman, Ambassador Talent
+crew = Special Thanks | Gretchen Oyster
+crew = Special Thanks | Josh Beren
+crew = Special Thanks | Eric Swanson
+crew = Special Thanks | Trone Buxbaum
+crew = Special Thanks | Lilah Buxbaum
+crew = Special Thanks | DOMA Coffee
+crew = Special Thanks | The Great PNW
+crew = Special Thanks | Bella Cucina
+crew = Special Thanks | USDA Forest Service
+crew = Special Thanks | Idaho Panhandle National Forests
+crew = Special Thanks | St. Joe Ranger District
+crew = Special Thanks | Post Falls Parks and Rec
+crew = Special Thanks | Kirsten Lindahl and The City of Post Falls
+crew = Special Thanks | Bureau of Land Management, Coeur d'Alene District
+crew = Special Thanks | Calix Lewis Renau
+crew = Special Thanks | Brand Clearances Courtesy of International Promotions
+crew = Special Thanks | Indie Film Ins and Outs
+crew = Special Thanks | Haylie Duff
+crew = Special Thanks | Jamie Klausner
+crew = Special Thanks | Equipment Provided by Spartan Cinema
+crew = Special Thanks | Blackmagic Camera Provided by B&B Video Productions
 
 # --- CAST THUMBNAILS: where the eyes sit (percent of the height, measured from the top) ---
 # thumbEyeDist = how big every face is on the cast thumbnails (eye gap as % of thumbnail width). Same number = same size for everyone. Bigger = closer.
