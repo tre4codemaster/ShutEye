@@ -528,6 +528,7 @@ contactText = Press · Festivals · Distribution
 email = erincarere@gmail.com
 social = Instagram | https://instagram.com/shuteyethemovie
 social = Facebook | https://www.facebook.com/ShutEyeMovie/
+social = TikTok | https://www.tiktok.com/@shuteyethemovie
 # Mailing list signup page (Mailchimp, Substack, etc.): signup = Label | link
 # signup = Join the mailing list | https://example.com/signup
 
